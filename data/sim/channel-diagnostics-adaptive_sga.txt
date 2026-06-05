@@ -1,0 +1,104 @@
+══ Flow-channel diagnostics ══
+Condition: adaptive_sga  |  runs/bot: 200  |  seed: 1592590336
+Channel: |g| ≤ 0.15  (g = (D−T)/T)
+
+── Weak (weak) ──
+  Per-run mean |g| — min 0.4062  p25 0.4614  p50 0.5919  p75 0.7229  p90 0.8348  p95 0.8848  max 0.9750
+  End-of-run |g|     — p50 0.3913  p90 0.7937  max 1.6194
+  Time-in-channel  — mean 8.1%  runs with >0% 96/200
+  Histogram (per-run mean |g|):
+    [0, 0.15)      0 (  0.0%) 
+    [0.15, 0.3)    0 (  0.0%) 
+    [0.3, 0.5)    69 ( 34.5%) █████████████████
+    [0.5, 0.75)   88 ( 44.0%) ██████████████████████
+    [0.75, 1)     43 ( 21.5%) ███████████
+    [1, 1.5)       0 (  0.0%) 
+    [1.5, 999]     0 (  0.0%) 
+  Run vs time (mean |g| by block, time-in-channel %):
+    runs   1–20   mean|g|=0.7621  in-channel=4.8%  avg T=86
+    runs  21–40   mean|g|=0.5800  in-channel=10.4%  avg T=22
+    runs  41–60   mean|g|=0.6297  in-channel=7.2%  avg T=19
+    runs  61–80   mean|g|=0.5720  in-channel=9.4%  avg T=17
+    runs  81–100  mean|g|=0.6125  in-channel=5.4%  avg T=15
+    runs 101–120  mean|g|=0.6000  in-channel=7.1%  avg T=16
+    runs 121–140  mean|g|=0.6106  in-channel=7.3%  avg T=16
+    runs 141–160  mean|g|=0.5107  in-channel=11.3%  avg T=15
+    runs 161–180  mean|g|=0.6220  in-channel=8.2%  avg T=18
+    runs 181–200  mean|g|=0.5862  in-channel=10.2%  avg T=18
+
+── Average (average) ──
+  Per-run mean |g| — min 0.4123  p25 0.4571  p50 0.5654  p75 0.7203  p90 0.8534  p95 0.8788  max 0.9570
+  End-of-run |g|     — p50 0.3330  p90 0.7620  max 1.4001
+  Time-in-channel  — mean 9.1%  runs with >0% 106/200
+  Histogram (per-run mean |g|):
+    [0, 0.15)      0 (  0.0%) 
+    [0.15, 0.3)    0 (  0.0%) 
+    [0.3, 0.5)    75 ( 37.5%) ███████████████████
+    [0.5, 0.75)   77 ( 38.5%) ███████████████████
+    [0.75, 1)     48 ( 24.0%) ████████████
+    [1, 1.5)       0 (  0.0%) 
+    [1.5, 999]     0 (  0.0%) 
+  Run vs time (mean |g| by block, time-in-channel %):
+    runs   1–20   mean|g|=0.7550  in-channel=2.9%  avg T=100
+    runs  21–40   mean|g|=0.5641  in-channel=8.2%  avg T=44
+    runs  41–60   mean|g|=0.5931  in-channel=10.0%  avg T=55
+    runs  61–80   mean|g|=0.5904  in-channel=10.5%  avg T=49
+    runs  81–100  mean|g|=0.5907  in-channel=9.8%  avg T=54
+    runs 101–120  mean|g|=0.5946  in-channel=9.1%  avg T=44
+    runs 121–140  mean|g|=0.6080  in-channel=7.9%  avg T=60
+    runs 141–160  mean|g|=0.5565  in-channel=10.7%  avg T=45
+    runs 161–180  mean|g|=0.5517  in-channel=11.8%  avg T=49
+    runs 181–200  mean|g|=0.5968  in-channel=10.2%  avg T=54
+
+── Skilled (skilled) ──
+  Per-run mean |g| — min 0.4178  p25 0.4654  p50 0.5700  p75 0.6602  p90 0.7527  p95 0.7881  max 0.8669
+  End-of-run |g|     — p50 0.2694  p90 0.5504  max 0.8070
+  Time-in-channel  — mean 8.5%  runs with >0% 106/200
+  Histogram (per-run mean |g|):
+    [0, 0.15)      0 (  0.0%) 
+    [0.15, 0.3)    0 (  0.0%) 
+    [0.3, 0.5)    67 ( 33.5%) █████████████████
+    [0.5, 0.75)  112 ( 56.0%) ████████████████████████████
+    [0.75, 1)     21 ( 10.5%) █████
+    [1, 1.5)       0 (  0.0%) 
+    [1.5, 999]     0 (  0.0%) 
+  Run vs time (mean |g| by block, time-in-channel %):
+    runs   1–20   mean|g|=0.6174  in-channel=6.0%  avg T=137
+    runs  21–40   mean|g|=0.5718  in-channel=9.1%  avg T=134
+    runs  41–60   mean|g|=0.5817  in-channel=8.3%  avg T=121
+    runs  61–80   mean|g|=0.5520  in-channel=9.8%  avg T=117
+    runs  81–100  mean|g|=0.5600  in-channel=9.7%  avg T=142
+    runs 101–120  mean|g|=0.5707  in-channel=8.6%  avg T=125
+    runs 121–140  mean|g|=0.6005  in-channel=6.6%  avg T=128
+    runs 141–160  mean|g|=0.5764  in-channel=8.1%  avg T=131
+    runs 161–180  mean|g|=0.5750  in-channel=8.9%  avg T=136
+    runs 181–200  mean|g|=0.5803  in-channel=9.5%  avg T=133
+
+── Expert (expert) ──
+  Per-run mean |g| — min 0.4111  p25 0.4820  p50 0.5497  p75 0.6210  p90 0.6847  p95 0.7209  max 0.8098
+  End-of-run |g|     — p50 0.1779  p90 0.4084  max 0.6013
+  Time-in-channel  — mean 9.2%  runs with >0% 125/200
+  Histogram (per-run mean |g|):
+    [0, 0.15)      0 (  0.0%) 
+    [0.15, 0.3)    0 (  0.0%) 
+    [0.3, 0.5)    64 ( 32.0%) ████████████████
+    [0.5, 0.75)  131 ( 65.5%) █████████████████████████████████
+    [0.75, 1)      5 (  2.5%) █
+    [1, 1.5)       0 (  0.0%) 
+    [1.5, 999]     0 (  0.0%) 
+  Run vs time (mean |g| by block, time-in-channel %):
+    runs   1–20   mean|g|=0.5097  in-channel=14.2%  avg T=193
+    runs  21–40   mean|g|=0.5547  in-channel=8.6%  avg T=235
+    runs  41–60   mean|g|=0.5871  in-channel=5.4%  avg T=212
+    runs  61–80   mean|g|=0.5434  in-channel=11.1%  avg T=219
+    runs  81–100  mean|g|=0.5651  in-channel=9.5%  avg T=206
+    runs 101–120  mean|g|=0.5584  in-channel=9.2%  avg T=241
+    runs 121–140  mean|g|=0.5641  in-channel=8.5%  avg T=220
+    runs 141–160  mean|g|=0.5905  in-channel=6.6%  avg T=202
+    runs 161–180  mean|g|=0.5397  in-channel=10.5%  avg T=216
+    runs 181–200  mean|g|=0.5802  in-channel=8.3%  avg T=217
+
+── Cross-bot p50 mean |g| (this session) ──
+  time_ramp      weak:0.947  average:0.823  skilled:0.514  expert:2.452
+  heuristic      weak:0.951  average:0.845  skilled:0.639  expert:0.442
+  adaptive_sga   weak:0.592  average:0.565  skilled:0.570  expert:0.550

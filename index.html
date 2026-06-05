@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Flow oriented DDA with PCG Endless Runner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <canvas id="game-canvas"></canvas>
+  <div id="hud">
+    <div id="hud-top">
+      <div class="hud-block">
+        <span class="hud-label">Score</span>
+        <span class="hud-value" id="hud-score">0</span>
+      </div>
+      <div class="hud-block">
+        <span class="hud-label">Alert</span>
+        <div id="warning-indicator">SECOND HIT</div>
+      </div>
+      <div class="hud-block">
+        <span class="hud-label">Time</span>
+        <span class="hud-value" id="hud-time">0:00</span>
+      </div>
+      <div class="hud-block">
+        <span class="hud-label">Range</span>
+        <span class="hud-value" id="hud-distance">0m</span>
+      </div>
+    </div>
+
+    <div id="flow-panel" class="flow-panel state-flow">
+      <div id="flow-label">FLOW</div>
+      <div id="flow-archetype">—</div>
+      <div class="flow-bar-row">
+        <span class="flow-bar-label">DIFF</span>
+        <div class="flow-bar-track">
+          <div class="flow-bar-fill" id="diff-bar-fill"></div>
+        </div>
+      </div>
+      <div class="flow-bar-row">
+        <span class="flow-bar-label">SKILL</span>
+        <div class="flow-bar-track">
+          <div class="flow-bar-fill" id="skill-bar-fill"></div>
+        </div>
+      </div>
+      <canvas id="flow-graph" width="280" height="96"></canvas>
+    </div>
+
+    <div id="speed-container">
+      <div id="speed-label">SPEED</div>
+      <div id="speed-value">000</div>
+      <div id="speed-sub">0 m/s</div>
+    </div>
+
+    <div id="hit-flash"></div>
+
+    <div id="menu-overlay" class="overlay">
+      <h1>Flow oriented DDA with PCG Endless Runner</h1>
+      <p class="subtitle" id="menu-subtitle">Adaptive flow · procedural tracks</p>
+      <div class="controls-grid">
+        <div><span class="key">← A</span> Left</div>
+        <div><span class="key">→ D</span> Right</div>
+        <div><span class="key">SPC ↑ W</span> Jump</div>
+        <div><span class="key">⇧ ↓ S</span> Slide</div>
+        <div style="grid-column: 1 / -1; text-align: center; margin-top: 4px;"><span class="key">[ ]</span> Mirror track bend</div>
+      </div>
+      <p class="press-to-play">ENTER OR TAP TO START</p>
+      <p class="overlay-hint">Study mode /?pid=P001 · Export telemetry E</p>
+    </div>
+
+    <div id="gameover-overlay" class="overlay hidden">
+      <h1>END</h1>
+      <div class="final-stats">
+        <div class="stat-block">
+          <span class="stat-label">Score</span>
+          <span class="stat-val" id="final-score">0</span>
+        </div>
+        <div class="stat-block">
+          <span class="stat-label">Time</span>
+          <span class="stat-val" id="final-time">0:00</span>
+        </div>
+        <div class="stat-block">
+          <span class="stat-label">Range</span>
+          <span class="stat-val" id="final-dist">0m</span>
+        </div>
+        <div class="stat-block">
+          <span class="stat-label">Peak</span>
+          <span class="stat-val" id="final-speed">0</span>
+        </div>
+      </div>
+      <p class="press-to-play">ENTER OR TAP TO RESTART</p>
+      <p class="overlay-hint">Export telemetry E</p>
+    </div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

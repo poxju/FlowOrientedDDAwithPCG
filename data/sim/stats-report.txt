@@ -1,0 +1,23 @@
+══ Synthetic eval — inferential summary ══
+
+Source: data/sim/cell-summary.csv
+
+── Kruskal–Wallis on per-seed mean flow-gap (groups = A/B/C conditions) ──
+bot        H          df     p            ε²       n
+weak       63.0169    2      1.666e-12    0.6968   90
+average    79.0331    2      6.661e-16    0.8768   90
+skilled    61.0169    2      4.384e-12    0.6743   90
+expert     79.1209    2      6.661e-16    0.8778   90
+
+── Cross-bot variance of mean flow-gap (lower = more equitable across skills) ──
+condition        variance     weak avg skilled expert
+time_ramp        0.330974     0.949  0.819  0.597  1.902
+heuristic        0.045080     0.946  0.847  0.629  0.476
+adaptive_sga     0.000592     0.615  0.607  0.582  0.562
+
+── Mean time-in-flow-channel (±15% relative gap), aggregated ──
+bot        time_ramp     heuristic     adaptive_sga  
+weak       0.0%          0.0%          7.9%          
+average    0.3%          0.0%          8.3%          
+skilled    12.2%         5.5%          8.9%          
+expert     6.5%          17.1%         9.7%          

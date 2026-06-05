@@ -1,0 +1,30 @@
+{
+  "name": "pcg-dda-runner",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:lan": "vite --host",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "flow-agent": "tsx src/tools/runFlowSim.ts",
+    "synthetic-eval": "tsx src/tools/runSyntheticEval.ts",
+    "synthetic-eval:analyze": "tsx src/tools/analyzeSyntheticEval.ts",
+    "synthetic-eval:actions": "tsx src/tools/dumpActionBreakdown.ts",
+    "synthetic-eval:channel": "tsx src/tools/dumpChannelDiagnostics.ts adaptive_sga 200",
+    "segment-rl-eval": "tsx src/tools/runSegmentRlEval.ts",
+    "analyze-runs": "tsx src/tools/analyzeRuns.ts",
+    "gen-sample-telemetry": "tsx src/tools/genSampleTelemetry.ts"
+  },
+  "dependencies": {
+    "three": "^0.165.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@types/three": "^0.165.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.4.0",
+    "vite": "^5.2.0"
+  }
+}

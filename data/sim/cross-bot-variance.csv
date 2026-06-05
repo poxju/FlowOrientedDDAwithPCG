@@ -1,0 +1,4 @@
+condition,varianceFlowGap,botMeans
+time_ramp,0.330974,weak:0.9488 average:0.8188 skilled:0.5971 expert:1.9016
+heuristic,0.045080,weak:0.9464 average:0.8468 skilled:0.6290 expert:0.4757
+adaptive_sga,0.000592,weak:0.6149 average:0.6075 skilled:0.5816 expert:0.5619
